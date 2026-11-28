@@ -1,6 +1,6 @@
 # Игры разума (Python)
 
-[![hexlet-check](https://github.com)](https://github.com/Julia888-M/devops-engineer-from-scratch-project-49/actions)
+[![hexlet-check](https://github.com/Julia888-M/devops-engineer-from-scratch-project-49/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/Julia888-M/devops-engineer-from-scratch-project-49/actions)
 
 **«Игры разума»** — набор из пяти консольных игр для тренировки логики и математического мышления. В каждой игре задаётся три вопроса подряд: три правильных ответа приносят победу, а любая ошибка завершает игру.
 
@@ -41,19 +41,19 @@ make package-install
 ### Демонстрация работы (Asciinema)
 
 #### 1. Игра «Проверка на чётность» (`brain-even`)
-[![asciicast](https://asciinema.org)](https://asciinema.org/a/4FDe8TBIQCAzAdwj)
+[![asciicast](https://asciinema.org/a/4FDe8TBIQCAzAdwj.svg)](https://asciinema.org/a/4FDe8TBIQCAzAdwj)
 
 #### 2. Игра «Калькулятор» (`brain-calc`)
-[![asciicast](https://asciinema.org)](https://asciinema.org/a/L09NnY8UpFfO9zQh)
+[![asciicast](https://asciinema.org/a/L09NnY8UpFfO9zQh.svg)](https://asciinema.org/a/L09NnY8UpFfO9zQh)
 
 #### 3. Игра «НОД» (`brain-gcd`)
-[![asciicast](https://asciinema.org)](https://asciinema.org/a/FZNJhmmtwldyz0Bd)
+[![asciicast](https://asciinema.org/a/FZNJhmmtwldyz0Bd.svg)](https://asciinema.org/a/FZNJhmmtwldyz0Bd)
 
 #### 4. Игра «Арифметическая прогрессия» (`brain-progression`)
-[![asciicast](https://asciinema.org)](https://asciinema.org/a/5zxtu9EBuRgSbkNb)
+[![asciicast](https://asciinema.org/a/5zxtu9EBuRgSbkNb.svg)](https://asciinema.org/a/5zxtu9EBuRgSbkNb)
 
 #### 5. Игра «Простое ли число?» (`brain-prime`)
-[![asciicast](https://asciinema.org)](https://asciinema.org/a/S1I5bFalB4eh5FCw)
+[![asciicast](https://asciinema.org/a/S1I5bFalB4eh5FCw.svg)](https://asciinema.org/a/S1I5bFalB4eh5FCw)
 
 ---
 
