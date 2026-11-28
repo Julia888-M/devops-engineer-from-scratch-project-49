@@ -42,3 +42,4 @@ brain-even https://asciinema.org/a/4FDe8TBIQCAzAdwj
 brain-calc https://asciinema.org/a/L09NnY8UpFfO9zQh
 brain-gcd https://asciinema.org/a/FZNJhmmtwldyz0Bd
 brain-progression  https://asciinema.org/a/5zxtu9EBuRgSbkNb                         
+brain-plain https://asciinema.org/a/S1I5bFalB4eh5FCw
