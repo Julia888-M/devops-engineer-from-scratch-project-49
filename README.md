@@ -38,6 +38,7 @@ cd devops-engineer-from-scratch-project-49
 [Хекслет](https://ru.hexlet.io/) — школа программирования: авторские программы обучения с практикой, поддержкой наставников и реальными проектами, которые остаются в резюме. Этот репозиторий — один из таких проектов.
 
 asciinema
-brain-even  https://asciinema.org/connect/3cd31aaa-d295-42cc-8088-bc38c5892619
-brain-calc https://asciinema.org/connect/3cd31aaa-d295-42cc-8088-bc38c5892619
-brain-gcd https://asciinema.org/connect/3cd31aaa-d295-42cc-8088-bc38c5892619
+brain-even https://asciinema.org/a/4FDe8TBIQCAzAdwj
+brain-calc https://asciinema.org/a/L09NnY8UpFfO9zQh
+brain-gcd https://asciinema.org/a/FZNJhmmtwldyz0Bd
+brain-progression  https://asciinema.org/a/5zxtu9EBuRgSbkNb                         
