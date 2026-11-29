@@ -1,6 +1,13 @@
+
 import random
 
 RULES = "What number is missing in the progression?"
+MIN_START = 1
+MAX_START = 50
+MIN_STEP = 1
+MAX_STEP = 10
+MIN_LENGTH = 5
+MAX_LENGTH = 10
 
 
 def generate_progression(start, step, length):
@@ -8,9 +15,9 @@ def generate_progression(start, step, length):
 
 
 def get_question_and_answer():
-    start = random.randint(1, 50)
-    step = random.randint(1, 10)
-    length = random.randint(5, 10)
+    start = random.randint(MIN_START, MAX_START)
+    step = random.randint(MIN_STEP, MAX_STEP)
+    length = random.randint(MIN_LENGTH, MAX_LENGTH)
 
     progression = generate_progression(start, step, length)
     hidden_index = random.randint(0, length - 1)
@@ -20,5 +27,4 @@ def get_question_and_answer():
     question = " ".join(progression)
 
     return question, correct_answer
-
 
