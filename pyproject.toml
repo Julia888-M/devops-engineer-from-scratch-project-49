@@ -1,7 +1,7 @@
 [project]
 name = "brain-games"
 version = "0.1.0"
-description = "Add your description here"
+description = "Set of five console math and logic games"
 readme = "README.md"
 authors = [
     { name = "Julia888-M", email = "julia.nikishova84@yandex.ru" }
